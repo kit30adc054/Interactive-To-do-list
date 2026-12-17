@@ -7,76 +7,75 @@
 }
 
 body {
-    background: #eef3ff;
-    color: #172554;
-    min-height: 100vh;
+    background: #f0f4ff;
+    color: #111827;
+    transition: 0.3s;
 }
 
 header {
-    background: linear-gradient(120deg, #1746c8, #38a9f5);
+    background: linear-gradient(110deg, #1745c5, #42b4f5);
     color: white;
     padding: 30px;
-    text-align: center;
     border-radius: 0 0 25px 25px;
+    text-align: center;
 }
 
 header h1 {
-    font-size: 36px;
+    font-size: 38px;
     margin-bottom: 10px;
 }
 
 header p {
-    font-size: 17px;
+    font-size: 18px;
 }
 
 .container {
-    max-width: 1100px;
+    max-width: 1250px;
     margin: 25px auto;
-    padding: 20px;
+    padding: 25px;
     background: white;
-    border-radius: 20px;
-    box-shadow: 0 5px 20px #00000012;
+    border-radius: 22px;
+    box-shadow: 0 5px 20px #00000010;
 }
 
 .summary {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    margin-bottom: 25px;
+    gap: 20px;
+    margin-bottom: 28px;
 }
 
 .box {
-    padding: 22px;
+    padding: 25px;
     text-align: center;
-    border-radius: 15px;
-    background: #e0eaff;
+    border-radius: 16px;
+    background: #dce7ff;
 }
 
 .box:nth-child(2) {
-    background: #d9f9e8;
+    background: #d9f7e8;
 }
 
 .box:nth-child(3) {
-    background: #ffe3e9;
+    background: #ffe0e8;
 }
 
 .box h2 {
-    font-size: 30px;
+    font-size: 34px;
     margin-bottom: 8px;
 }
 
 .task-input {
     display: flex;
-    gap: 10px;
-    margin-bottom: 25px;
+    gap: 12px;
+    margin-bottom: 28px;
 }
 
 input, select {
-    padding: 13px;
-    border: 1px solid #ccc;
-    border-radius: 9px;
-    font-size: 15px;
-    min-width: 0;
+    padding: 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
 }
 
 #taskInput {
@@ -85,15 +84,17 @@ input, select {
 
 button {
     border: none;
-    padding: 13px 18px;
-    border-radius: 9px;
+    padding: 14px 20px;
+    border-radius: 10px;
     background: #1764e8;
     color: white;
     cursor: pointer;
     font-size: 15px;
+    transition: 0.2s;
 }
 
 button:hover {
+    transform: translateY(-2px);
     background: #0845b5;
 }
 
@@ -105,15 +106,21 @@ button:hover {
 
 .filters button {
     border-radius: 25px;
+    padding: 13px 25px;
 }
 
 .task {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    padding: 17px;
+    gap: 15px;
+    padding: 20px;
     border-bottom: 1px solid #e5e7eb;
+    transition: 0.2s;
+}
+
+.task:hover {
+    background: #f5f8ff;
 }
 
 .task-info {
@@ -121,13 +128,14 @@ button:hover {
 }
 
 .task-info h3 {
-    font-size: 16px;
-    margin-bottom: 7px;
+    font-size: 18px;
+    margin-bottom: 8px;
 }
 
 .task-info p {
     color: #64748b;
-    font-size: 13px;
+    font-size: 14px;
+    margin-bottom: 7px;
 }
 
 .completed-task {
@@ -136,25 +144,47 @@ button:hover {
 }
 
 .priority {
-    font-size: 13px;
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 25px;
+    font-size: 14px;
     font-weight: bold;
 }
 
-.high { color: #e11d48; }
-.medium { color: #d97706; }
-.low { color: #059669; }
+.high {
+    color: #dc2626;
+    background: #ffe0e0;
+}
+
+.medium {
+    color: #d97706;
+    background: #fff0c2;
+}
+
+.low {
+    color: #059669;
+    background: #d9f7e8;
+}
 
 .task-actions {
     display: flex;
-    gap: 7px;
+    align-items: center;
+    gap: 10px;
 }
 
-.delete-btn {
-    background: #ef4444;
+.task-actions input {
+    width: 20px;
+    height: 20px;
 }
 
 .edit-btn {
-    background: #647de9;
+    background: #dceaff;
+    color: #1756ce;
+}
+
+.delete-btn {
+    background: #ffe1e1;
+    color: #dc2626;
 }
 
 footer {
@@ -166,7 +196,7 @@ footer {
     text-align: center;
 }
 
-@media (max-width: 700px) {
+@media(max-width: 750px) {
     .summary {
         grid-template-columns: 1fr;
     }
